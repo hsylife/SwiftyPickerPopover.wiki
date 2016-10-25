@@ -1,1 +1,1 @@
-Welcome to the SwiftyPickerPopover wiki!
+Please read "Release note".
